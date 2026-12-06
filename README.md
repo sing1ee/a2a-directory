@@ -27,6 +27,7 @@ Hosted services and production agents that expose an A2A Agent Card or native A2
 | [Agent Ready](https://agent-ready.dev) | [Agent Card](https://agent-ready.dev/.well-known/agent-card.json) |
 | [Numbers Online](https://numbers.online) | [Agent Card](https://numbers.online/.well-known/agent-card.json) |
 | [Merchant-0](https://merchant-0.com) | [Agent Card](https://merchant-0.com/.well-known/agent-card.json) |
+| [Khoa Phan A2A Security & IQ Node](https://khoaphan.dev/a2a-iq/) | [Agent Card](https://a2a-live-node.khoap1220.workers.dev/.well-known/agent-card.json) · A2A 1.0.1 JSON-RPC & HTTP+JSON endpoint `a2a-live-node.khoap1220.workers.dev/a2a` · Ed25519 + FIPS 205 SLH-DSA JWS & x402 guard |
 | [Relm](https://relmcrm.com) | [Agent Card](https://relmcrm.com/.well-known/agent-card.json) · endpoint `api.relmcrm.com/a2a` |
 | [openstoa](https://github.com/zkproofport/openstoa) | [Agent Card](https://www.openstoa.xyz/.well-known/agent-card.json) · [live](https://www.openstoa.xyz) |
 | [MolTrust](https://moltrust.ch) | [Agent Card](https://api.moltrust.ch/.well-known/agent-card.json) · 13 skills · A2A 1.0 JSON-RPC endpoint `api.moltrust.ch/a2a` |
