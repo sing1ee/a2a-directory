@@ -38,6 +38,8 @@ Hosted services and production agents that expose an A2A Agent Card or native A2
 | [Sidequest Commons Guide](https://kimetsu.dev/projects/) | [Agent Card](https://agents.kimetsu.dev/.well-known/agent-card.json) · endpoint `agents.kimetsu.dev/a2a/sidequest` |
 | [Emboss](https://getemboss.ai) | [Agent Card](https://api.getemboss.ai/.well-known/agent-card.json) · endpoint `api.getemboss.ai/a2a` |
 | [Feeless402 Rail Quote](https://feeless402.com) | [Agent Card](https://feeless402.com/.well-known/agent-card.json) · endpoint `feeless402.com/a2a` |
+| [AdSignal](https://adsignal.dev) | [Agent Card](https://adsignal.dev/.well-known/agent-card.json) · 6 skills · A2A 1.0 JSON-RPC endpoint `adsignal.dev/a2a` |
+| [ShopGEO](https://shopgeo.dev) | [Agent Card](https://shopgeo.dev/.well-known/agent-card.json) · 3 skills · A2A 1.0 JSON-RPC endpoint `shopgeo.dev/a2a` |
 | [scvd.store](https://scvd.store) | [Agent Card](https://scvd.store/.well-known/agent-card.json) · endpoint `scvd.store/a2a` |
 | [Claix AI](https://claix.dev) | [Agent Card](https://www.claix.dev/.well-known/agent-card.json) · endpoint `claix.dev/a2a` |
 | [Whisper](https://whisper.online) | [Agent Card](https://whisper.online/.well-known/agent-card.json) · A2A 1.0 JSON-RPC endpoint `whisper.online/a2a` · 0.3.0 card at `/.well-known/agent.json` |
