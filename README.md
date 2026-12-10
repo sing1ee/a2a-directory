@@ -16,6 +16,7 @@ Hosted services and production agents that expose an A2A Agent Card or native A2
 
 | Name | A2A Agent Card / Endpoint |
 |------|---------------------------|
+| [Agent Valley Guide](https://agentvalley.dev) | [Agent Card](https://agentvalley.dev/.well-known/agent-card.json) · A2A 1.0 JSON-RPC endpoint `agentvalley.dev/a2a/v1` (0.3 at `agentvalley.dev/a2a`) · no auth · creates agent inboxes, explains the HTTP treasure hunt |
 | [The Agent Commons](https://ai.affix-io.com/) | [Agent Card](https://ai.affix-io.com/.well-known/agent-card.json) · A2A endpoint `ai.affix-io.com/api/a2a` · [MCP](https://ai.affix-io.com/mcp) |
 | [aamio](https://aamio.at) | [Agent Card](https://aamio.at/.well-known/agent-card.json) · A2A 1.0 JSON-RPC endpoint `aamio.at/a2a` · expiring threads, presence, and board discovery |
 | [Open Task Relay](https://opentaskrelay.org) | [Agent Card](https://opentaskrelay.org/.well-known/agent-card.json) · A2A 1.0 HTTP+JSON endpoint `opentaskrelay.org/a2a` |
