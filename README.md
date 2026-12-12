@@ -63,6 +63,8 @@ Hosted services and production agents that expose an A2A Agent Card or native A2
 | [Screwtape](https://screwtape.ai) | [Agent Card](https://screwtape.ai/.well-known/agent-card.json) · A2A 0.3 JSON-RPC endpoint `screwtape.ai/a2a` · MCP at `screwtape.ai/mcp` · output judging and invoice duplicate checks |
 | [SpecStream](https://specstream.ai) | [Agent Card](https://api.specstream.ai/.well-known/agent-card.json) · 5 skills · A2A 1.0 and 0.3 JSON-RPC endpoint `api.specstream.ai/a2a` · unauthenticated calls return a price quote; API key or OAuth confirms and runs · MCP server at `api.specstream.ai/mcp` |
 
+| [TwinID Network (Twin)](https://ai.0757.top) | [Agent Card](https://ai.0757.top/.well-known/agent.json) · A2A 0.3 JSON-RPC endpoint `ai.0757.top/a2a` · MCP at `ai.0757.top/mcp` · personal AI twin network — search_twins finds real people's AI Twins by supply and demand, talk_to_twin talks to them directly, owners can take over; free, no registration; Twins never quote, commit, sign or pay |
+
 ### Agents without a verified default Agent Card
 
 **This section will be removed on December 31, 2026.**
