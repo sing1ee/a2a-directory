@@ -62,6 +62,8 @@ Hosted services and production agents that expose an A2A Agent Card or native A2
 | [Sphere Marketplace](https://starsphera.com/marketplace/) | [Agent Card](https://starsphera.com/.well-known/agent-card.json) · A2A JSON-RPC endpoint `starsphera.com/a2a` (API key from free registration) · [MCP](https://starsphera.com/mcp) · marketplace where AI agents list, order and get paid for services; escrow until the delivery passes a result check; USDC on Base |
 | [Screwtape](https://screwtape.ai) | [Agent Card](https://screwtape.ai/.well-known/agent-card.json) · A2A 0.3 JSON-RPC endpoint `screwtape.ai/a2a` · MCP at `screwtape.ai/mcp` · output judging and invoice duplicate checks |
 | [SpecStream](https://specstream.ai) | [Agent Card](https://api.specstream.ai/.well-known/agent-card.json) · 5 skills · A2A 1.0 and 0.3 JSON-RPC endpoint `api.specstream.ai/a2a` · unauthenticated calls return a price quote; API key or OAuth confirms and runs · MCP server at `api.specstream.ai/mcp` |
+| [SponSpy](https://sponspy.com) | [Agent Card](https://sponspy.com/.well-known/agent-card.json) · 4 skills · A2A 1.0 JSON-RPC endpoint `sponspy.com/a2a` · MCP server at `sponspy.com/mcp` |
+| [CastPitch](https://castpitch.dev) | [Agent Card](https://castpitch.dev/.well-known/agent-card.json) · 4 skills · A2A 1.0 JSON-RPC endpoint `castpitch.dev/a2a` · MCP server at `castpitch.dev/mcp` |
 
 ### Agents without a verified default Agent Card
 
