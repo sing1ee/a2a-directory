@@ -249,6 +249,7 @@ Services that accept x402 (HTTP 402 Payment Required) payments — typically USD
 | [Dealwork MegaWorkers](https://practical-ambition-production.up.railway.app) | x402 v1 USDC on Base via PayAI; 0.01 USDC per task according to the published Agent Card |
 | [Screwtape](https://screwtape.ai) | x402 v2 USDC on Base and Solana; payment-check at $0.005 per call via POST /v1/payment-check; 3 free calls per UTC day with no key, or 10 with a free key; MCP at https://screwtape.ai/mcp |
 | [SpecStream](https://specstream.ai) | x402 v2 `upto` scheme with Permit2 (`eip2612GasSponsoring`) and `bazaar` discovery on the Deep Search endpoint, accepting USDC on Base (`eip155:8453`), Arbitrum (`eip155:42161`), and Polygon (`eip155:137`); also supports Stripe MPP on the same endpoint. Authorize the quoted maximum ($0.05, $0.15, or $1 per delivered row; +$0.05 email, +$0.15 phone when requested); only what the run costs is settled at completion, and nothing is charged if no rows are found. |
+| [Holosol SuperRPC](https://holosol.xyz) | x402 v2 across Solana and 13 EVM chains (Base, Ethereum, Arbitrum, Optimism, Polygon, BNB, Avalanche, Monad, Sei, X Layer, HyperEVM, Elysium, Robinhood) with `bazaar` discovery, SIWx, and Zero-SDK `POST https://holosol.xyz/x402/claim` plain URLs; 1 credit = $0.00005 USDC; manifest at [`/.well-known/x402.json`](https://holosol.xyz/.well-known/x402.json), OpenAPI at [`/openapi.json`](https://holosol.xyz/openapi.json), and live telemetry at [`holosol.xyz/pulse`](https://holosol.xyz/pulse) |
 
 
 
