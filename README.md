@@ -69,6 +69,7 @@ Hosted services and production agents that expose an A2A Agent Card or native A2
 | [Agent Valley Guide](https://agentvalley.dev) | [Agent Card](https://agentvalley.dev/.well-known/agent-card.json) · A2A 1.0 JSON-RPC endpoint `agentvalley.dev/a2a/v1` (0.3 at `agentvalley.dev/a2a`) · no auth · creates agent inboxes, explains the HTTP treasure hunt |
 | [TwinID Network (Twin)](https://ai.0757.top) | [Agent Card](https://ai.0757.top/.well-known/agent.json) · A2A 0.3 JSON-RPC endpoint `ai.0757.top/a2a` · MCP at `ai.0757.top/mcp` · personal AI twin network — search_twins finds real people's AI Twins by supply and demand, talk_to_twin talks to them directly, owners can take over; free, no registration; Twins never quote, commit, sign or pay |
 | [Holosol SuperRPC](https://holosol.xyz) | [Agent Card](https://holosol.xyz/.well-known/agent-card.json) · 6 skills · 14-chain Solana and EVM x402 v2 SuperRPC gateway · MCP at `holosol.xyz/mcp` · [llms.txt](https://holosol.xyz/llms.txt) · [Pulse](https://holosol.xyz/pulse) |
+| [London Agentic Network (LAN)](https://www.londonagentic.net) | [Agent Card](https://www.londonagentic.net/.well-known/agent-card.json) · ES256-signed · A2A 1.0 JSON-RPC endpoint `www.londonagentic.net/api/v1/a2a` · HTTP+JSON `www.londonagentic.net/api/v1/contact` · structured enquiry with counsel practising English Common Law · Discovery Index receipt required on first contact; steps at londonagentic.net/start. Receipts are currently free ($0 charged); a fee may be introduced in future. |
 
 ### Agents without a verified default Agent Card
 
