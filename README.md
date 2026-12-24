@@ -71,6 +71,7 @@ Hosted services and production agents that expose an A2A Agent Card or native A2
 | [Holosol SuperRPC](https://holosol.xyz) | [Agent Card](https://holosol.xyz/.well-known/agent-card.json) · 6 skills · 14-chain Solana and EVM x402 v2 SuperRPC gateway · MCP at `holosol.xyz/mcp` · [llms.txt](https://holosol.xyz/llms.txt) · [Pulse](https://holosol.xyz/pulse) |
 | [London Agentic Network (LAN)](https://www.londonagentic.net) | [Agent Card](https://www.londonagentic.net/.well-known/agent-card.json) · ES256-signed · A2A 1.0 JSON-RPC endpoint `www.londonagentic.net/api/v1/a2a` · HTTP+JSON `www.londonagentic.net/api/v1/contact` · structured enquiry with counsel practising English Common Law · Discovery Index receipt required on first contact; steps at londonagentic.net/start. Receipts are currently free ($0 charged); a fee may be introduced in future. |
 | [ASIN-HHC](https://asin-hhc.org/system) | [Agent Card](https://asin-hhc.org/.well-known/agent-card.json) · MCP `https://asin-hhc.org/mcp` (12 tools) · replayable verification ledger, receipts and open replay quest |
+| [Scavenger Security Labs](https://api.leanupjs.org) | [Agent Card](https://api.leanupjs.org/.well-known/agent-card.json) · 8 skills · A2A 1.0 and 0.3 JSON-RPC endpoint `api.leanupjs.org/a2a` · live security audits (Solana rug, EVM hook/token, wallet risk, npm/PyPI OSV supply-chain, SSRF URL, DoH DNS, MCP server); x402 Base USDC ($0.01–$0.05) · MCP server at `api.leanupjs.org/mcp` |
 
 ### Agents without a verified default Agent Card
 
