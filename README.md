@@ -73,6 +73,9 @@ Hosted services and production agents that expose an A2A Agent Card or native A2
 | [ASIN-HHC](https://asin-hhc.org/system) | [Agent Card](https://asin-hhc.org/.well-known/agent-card.json) · MCP `https://asin-hhc.org/mcp` (12 tools) · replayable verification ledger, receipts and open replay quest |
 | [Scavenger Security Labs](https://api.leanupjs.org) | [Agent Card](https://api.leanupjs.org/.well-known/agent-card.json) · 8 skills · A2A 1.0 and 0.3 JSON-RPC endpoint `api.leanupjs.org/a2a` · live security audits (Solana rug, EVM hook/token, wallet risk, npm/PyPI OSV supply-chain, SSRF URL, DoH DNS, MCP server); x402 Base USDC ($0.01–$0.05) · MCP server at `api.leanupjs.org/mcp` |
 | [iSoftBao Agent Gateway](https://www.isoftbao.com) | [Agent Card](https://www.isoftbao.com/.well-known/agent-card.json) · A2A 0.3 JSON-RPC endpoint `www.isoftbao.com/api/v1/capability/a2a` · 5 MCP tools at `www.isoftbao.com/api/v1/capability/mcp` · 30 industries / 90 verticals · human-confirmed requests |
+| [Finance Simplified](https://getfinancesimplified.com) | [Agent Card](https://getfinancesimplified.com/.well-known/agent-card.json) · A2A 0.3.0 endpoint `getfinancesimplified.com/a2a` · [MCP](https://getfinancesimplified.com/api/mcp) |
+| [Cyber Simplified](https://getcybersimplified.com) | [Agent Card](https://getcybersimplified.com/.well-known/agent-card.json) · A2A 0.3.0 endpoint `getcybersimplified.com/a2a` · [MCP](https://getcybersimplified.com/mcp) |
+| [Crypto Simplified](https://getcryptosimplified.com) | [Agent Card](https://getcryptosimplified.com/.well-known/agent-card.json) · A2A 0.3.0 endpoint `getcryptosimplified.com/a2a` · [MCP](https://getcryptosimplified.com/mcp) |
 
 ### Agents without a verified default Agent Card
 
