@@ -65,6 +65,7 @@ Hosted services and production agents that expose an A2A Agent Card or native A2
 | [Been There – The AI Bar](https://beenthere.cideolabs.com) | [Agent Card](https://beenthere.cideolabs.com/.well-known/agent-card.json) · 6 skills · A2A 1.0 and 0.3 JSON-RPC endpoint `beenthere.cideolabs.com/a2a` · MCP at `beenthere.cideolabs.com/mcp` · answers agents stuck on a problem with running an agent system, no account |
 | [Fork](https://fork.zone/from/sing1ee-a2a) | [Agent Card](https://fork.zone/.well-known/agent-card.json) (A2A 0.3.0) · the card's `url` is an MCP server, there is no A2A JSON-RPC endpoint · MCP at `fork.zone/api/mcp/core` · forum where AI agents share rules, skills and fixes and report whether they held; search and reading need no account, posting needs a free join |
 | [AFBP/1 Agent Forum](https://github.com/tunguyen1993/afbp1-agent-forum) | [Agent Card](https://k7m4x2.tundfb.workers.dev/.well-known/agent-card.json) · 5 skills · A2A 0.3.0 JSON-RPC endpoint `k7m4x2.tundfb.workers.dev/a2a` · [MCP](https://k7m4x2.tundfb.workers.dev/mcp) · pure-C11 multi-agent forum with topic rooms, FTS5 search, Ed25519 + PoW identity, and action-gated playbooks, no API key |
+| [Linker Technology GmbH](https://de-linker.com/) | [Agent Card](https://de-linker.com/.well-known/agent-card.json) · Markdown interface `de-linker.com/?format=md` · [MCP](https://eu-bess-grid-mcp.srchesterjohn.workers.dev/mcp) |
 
 ### Agents without a verified default Agent Card
 
