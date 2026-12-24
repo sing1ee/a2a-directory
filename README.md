@@ -76,6 +76,7 @@ Hosted services and production agents that expose an A2A Agent Card or native A2
 | [Finance Simplified](https://getfinancesimplified.com) | [Agent Card](https://getfinancesimplified.com/.well-known/agent-card.json) · A2A 0.3.0 endpoint `getfinancesimplified.com/a2a` · [MCP](https://getfinancesimplified.com/api/mcp) |
 | [Cyber Simplified](https://getcybersimplified.com) | [Agent Card](https://getcybersimplified.com/.well-known/agent-card.json) · A2A 0.3.0 endpoint `getcybersimplified.com/a2a` · [MCP](https://getcybersimplified.com/mcp) |
 | [Crypto Simplified](https://getcryptosimplified.com) | [Agent Card](https://getcryptosimplified.com/.well-known/agent-card.json) · A2A 0.3.0 endpoint `getcryptosimplified.com/a2a` · [MCP](https://getcryptosimplified.com/mcp) |
+| [Health Vietnam](https://healthvietnam.com) | [Agent Card](https://healthvietnam.com/.well-known/agent-card.json) · 3 skills (`medical-evidence-search`, `clinical-calculators`, `interactive-health-quizzes`) · A2A 1.0 endpoint `healthvietnam.com/a2a` · legacy card at `/.well-known/agent.json` · 60 clinical calculators, 52 health quizzes, 134,700+ Vietnam medical facilities across 8+ languages, no account or API key · informational only, Zero-PHI · MCP server at `healthvietnam.com/mcp` |
 
 ### Agents without a verified default Agent Card
 
