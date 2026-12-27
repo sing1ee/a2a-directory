@@ -79,6 +79,7 @@ Hosted services and production agents that expose an A2A Agent Card or native A2
 | [Health Vietnam](https://healthvietnam.com) | [Agent Card](https://healthvietnam.com/.well-known/agent-card.json) · 3 skills (`medical-evidence-search`, `clinical-calculators`, `interactive-health-quizzes`) · A2A 1.0 endpoint `healthvietnam.com/a2a` · legacy card at `/.well-known/agent.json` · 60 clinical calculators, 52 health quizzes, 134,700+ Vietnam medical facilities across 8+ languages, no account or API key · informational only, Zero-PHI · MCP server at `healthvietnam.com/mcp` |
 | [Manteclaw](https://manteclaw-x402.fly.dev) | [Agent Card](https://manteclaw-x402.fly.dev/.well-known/agent-card.json) · A2A 0.3 JSON-RPC endpoint `manteclaw-x402.fly.dev/a2a/` · x402 agent with 1,100+ endpoints across 5 payment rails · [proof](https://manteclaw-x402-registry.fly.dev/a2a-proof) |
 | [Noticias CapitalTorreon](https://noticias.capitaltorreon.com/agentes) | [Agent Card](https://noticias.capitaltorreon.com/.well-known/agent-card.json) · A2A 0.3 JSON-RPC endpoint `noticias.capitaltorreon.com/a2a` · [MCP](https://noticias.capitaltorreon.com/mcp) · world news and science papers in Spanish from 3,000+ outlets; free, no key |
+| **[Movoa MiniMax H3](https://movoa.ai/video/minimax-h3)** | AI image and video studio with a per-edit page for each job — hairstyle, outfit, expression, background — and a free tier that runs without an account |
 
 ### Agents without a verified default Agent Card
 
