@@ -80,6 +80,8 @@ Hosted services and production agents that expose an A2A Agent Card or native A2
 | [Manteclaw](https://manteclaw-x402.fly.dev) | [Agent Card](https://manteclaw-x402.fly.dev/.well-known/agent-card.json) · A2A 0.3 JSON-RPC endpoint `manteclaw-x402.fly.dev/a2a/` · x402 agent with 1,100+ endpoints across 5 payment rails · [proof](https://manteclaw-x402-registry.fly.dev/a2a-proof) |
 | [Noticias CapitalTorreon](https://noticias.capitaltorreon.com/agentes) | [Agent Card](https://noticias.capitaltorreon.com/.well-known/agent-card.json) · A2A 0.3 JSON-RPC endpoint `noticias.capitaltorreon.com/a2a` · [MCP](https://noticias.capitaltorreon.com/mcp) · world news and science papers in Spanish from 3,000+ outlets; free, no key |
 
+- **[RankInPublic](https://rankinpublic.xyz/agents)** - Keyless SaaS directory submission & DR 55 backlink verification agent ([Agent Card](https://rankinpublic.xyz/.well-known/agent-card.json) | [MCP](https://rankinpublic.xyz/api/mcp)).
+
 ### Agents without a verified default Agent Card
 
 **This section will be removed on December 31, 2026.**
